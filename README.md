@@ -12,7 +12,7 @@ A Python program that draws one newspaper-style poster summing up Thursday 3 Dec
 2. **Tech — Nvidia chief grilled as AI chips were diverted to China.** Nvidia CEO Jensen Huang testified before the US Senate as lawmakers pressed him and Commerce Secretary Howard Lutnick over how advanced AI chips reached China; his top lawyer's nine-hour testimony contradicted Huang's account, and Huang shifted his stance on the Megaspeed chip diversion ahead of the hearing.
 3. **Asia — Kim ends first state visit to China in 44 years.** Kim Jong Un's state visit to China (1–3 December) concluded with a tour of Tianjin. Welcomed with a 21-gun salute at the Great Hall of the People, he told Xi Jinping that ties with China are North Korea's "first strategic task"; Xi pledged firm support. It was the first state visit to China by a North Korean leader since Kim Il-sung in 1982.
 
-**Ticker:** oil jumps on Iran tensions — Brent $92.11, WTI $86.60; the yen breaks 160 per dollar as Japanese and US finance chiefs plan currency talks.
+**Ticker:** oil falls as record US output outweighs Gulf risks — Brent $92.94, WTI $84.36 (Dec-3 close, Reuters); the yen breaks 160 per dollar as Japanese and US finance chiefs plan currency talks.
 
 ## Run it
 
